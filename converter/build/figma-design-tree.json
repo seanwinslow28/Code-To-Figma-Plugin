@@ -1,47 +1,1387 @@
 {
-  "type": "FRAME",
-  "name": "Screen",
-  "size": {
-    "w": 390,
-    "h": 844
-  },
+  "name": "Game Boy Fitness Tracker Prototype",
   "fills": [
     {
-      "hex": "#FFFFFF"
+      "type": "SOLID",
+      "color": {
+        "r": 0.8980392156862745,
+        "g": 0.9058823529411765,
+        "b": 0.9215686274509803
+      },
+      "opacity": 1
     }
   ],
-  "layout": {
-    "mode": "VERTICAL",
-    "padding": 24,
-    "spacing": 16,
-    "mainAlign": "MIN",
-    "crossAlign": "MIN"
-  },
-  "children": [
+  "effects": [
     {
-      "type": "TEXT",
-      "name": "Title",
-      "text": "Hello",
-      "font": {
-        "family": "Roboto",
-        "style": "Regular",
-        "size": 28
+      "type": "DROP_SHADOW",
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0.1
       },
-      "color": "#111111"
+      "offset": {
+        "x": -10,
+        "y": -10
+      },
+      "radius": 0,
+      "spread": 0
     },
     {
-      "type": "RECTANGLE",
-      "name": "Card",
-      "size": {
-        "w": 342,
-        "h": 120
+      "type": "DROP_SHADOW",
+      "color": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 0.2
       },
-      "fills": [
-        {
-          "hex": "#F3F4F6"
-        }
-      ],
-      "cornerRadius": 16
+      "offset": {
+        "x": 10,
+        "y": 10
+      },
+      "radius": 0,
+      "spread": 0
     }
-  ]
+  ],
+  "strokes": [
+    {
+      "type": "SOLID",
+      "color": {
+        "r": 0.612,
+        "g": 0.639,
+        "b": 0.686,
+        "a": 1
+      },
+      "strokeWeight": 2,
+      "strokeAlign": "CENTER"
+    }
+  ],
+  "type": "FRAME",
+  "size": {
+    "w": 430,
+    "h": 750
+  },
+  "cornerRadius": [
+    20,
+    20,
+    80,
+    20
+  ],
+  "children": [
+    {
+      "name": "Power LED Section",
+      "type": "FRAME",
+      "size": {
+        "w": 390,
+        "h": 30
+      },
+      "layout": {
+        "mode": "HORIZONTAL",
+        "mainAlign": "SPACE_BETWEEN",
+        "crossAlign": "CENTER"
+      },
+      "children": [
+        {
+          "name": "Spacer Left",
+          "type": "FRAME",
+          "size": {
+            "w": 130,
+            "h": 30
+          }
+        },
+        {
+          "name": "Cartridge Slot",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.611764705882353,
+                "g": 0.6392156862745098,
+                "b": 0.6862745098039216
+              },
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.5,
+                "g": 0.5,
+                "b": 0.5,
+                "a": 1
+              },
+              "strokeWeight": 1,
+              "strokeAlign": "CENTER"
+            }
+          ],
+          "type": "RECTANGLE",
+          "size": {
+            "w": 64,
+            "h": 8
+          },
+          "cornerRadius": 2
+        },
+        {
+          "name": "Spacer Right",
+          "type": "FRAME",
+          "size": {
+            "w": 130,
+            "h": 30
+          }
+        }
+      ]
+    },
+    {
+      "name": "Screen Section",
+      "type": "FRAME",
+      "size": {
+        "w": 390,
+        "h": 480
+      },
+      "layout": {
+        "mode": "VERTICAL",
+        "mainAlign": "CENTER"
+      },
+      "children": [
+        {
+          "name": "Screen Bezel",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.29411764705882354,
+                "g": 0.3333333333333333,
+                "b": 0.38823529411764707
+              },
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.216,
+                "g": 0.251,
+                "b": 0.322,
+                "a": 1
+              },
+              "strokeWeight": 2,
+              "strokeAlign": "CENTER"
+            }
+          ],
+          "type": "FRAME",
+          "size": {
+            "w": 352,
+            "h": 448
+          },
+          "cornerRadius": 10,
+          "children": [
+            {
+              "name": "LCD Screen",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.6078431372549019,
+                    "g": 0.7372549019607844,
+                    "b": 0.058823529411764705
+                  },
+                  "opacity": 1
+                }
+              ],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.545,
+                    "g": 0.675,
+                    "b": 0.059,
+                    "a": 1
+                  },
+                  "strokeWeight": 4,
+                  "strokeAlign": "CENTER"
+                }
+              ],
+              "type": "FRAME",
+              "size": {
+                "w": 304,
+                "h": 400
+              },
+              "layout": {
+                "mode": "VERTICAL"
+              },
+              "children": [
+                {
+                  "name": "Main Content",
+                  "type": "FRAME",
+                  "size": {
+                    "w": 288,
+                    "h": 300
+                  },
+                  "layout": {
+                    "mode": "VERTICAL",
+                    "spacing": 16,
+                    "mainAlign": "CENTER"
+                  },
+                  "children": [
+                    {
+                      "name": "Avatar Container",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 0.5450980392156862,
+                            "g": 0.6745098039215687,
+                            "b": 0.058823529411764705
+                          },
+                          "opacity": 1
+                        }
+                      ],
+                      "effects": [
+                        {
+                          "type": "INNER_SHADOW",
+                          "color": {
+                            "r": 0.608,
+                            "g": 0.737,
+                            "b": 0.059,
+                            "a": 1
+                          },
+                          "offset": {
+                            "x": 2,
+                            "y": 2
+                          },
+                          "radius": 0
+                        },
+                        {
+                          "type": "INNER_SHADOW",
+                          "color": {
+                            "r": 0.188,
+                            "g": 0.384,
+                            "b": 0.188,
+                            "a": 1
+                          },
+                          "offset": {
+                            "x": -2,
+                            "y": -2
+                          },
+                          "radius": 0
+                        }
+                      ],
+                      "strokes": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 0.059,
+                            "g": 0.22,
+                            "b": 0.059,
+                            "a": 1
+                          },
+                          "strokeWeight": 4,
+                          "strokeAlign": "CENTER"
+                        }
+                      ],
+                      "type": "FRAME",
+                      "size": {
+                        "w": 216,
+                        "h": 216
+                      },
+                      "cornerRadius": 4,
+                      "children": [
+                        {
+                          "name": "Character Image",
+                          "fills": [
+                            {
+                              "type": "IMAGE",
+                              "imageRef": "pixelCharacter",
+                              "scaleMode": "FIT"
+                            }
+                          ],
+                          "type": "RECTANGLE",
+                          "size": {
+                            "w": 208,
+                            "h": 208
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Menu Buttons",
+                      "type": "FRAME",
+                      "size": {
+                        "w": 176,
+                        "h": 84
+                      },
+                      "layout": {
+                        "mode": "VERTICAL",
+                        "spacing": 4
+                      },
+                      "children": [
+                        {
+                          "name": "Activity Button",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0.5450980392156862,
+                                "g": 0.6745098039215687,
+                                "b": 0.058823529411764705
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "effects": [
+                            {
+                              "type": "INNER_SHADOW",
+                              "color": {
+                                "r": 0.608,
+                                "g": 0.737,
+                                "b": 0.059,
+                                "a": 1
+                              },
+                              "offset": {
+                                "x": 2,
+                                "y": 2
+                              },
+                              "radius": 0
+                            }
+                          ],
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0.059,
+                                "g": 0.22,
+                                "b": 0.059,
+                                "a": 1
+                              },
+                              "strokeWeight": 4,
+                              "strokeAlign": "CENTER"
+                            }
+                          ],
+                          "type": "FRAME",
+                          "size": {
+                            "w": 176,
+                            "h": 24
+                          },
+                          "cornerRadius": 4,
+                          "children": [
+                            {
+                              "name": "ACTIVITY",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0.059,
+                                    "g": 0.22,
+                                    "b": 0.059,
+                                    "a": 1
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "type": "TEXT",
+                              "text": "ACTIVITY",
+                              "font": {
+                                "fontName": {
+                                  "family": "VT323",
+                                  "style": "Regular"
+                                },
+                                "size": 20,
+                                "case": "UPPER"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "color": "rgb(15, 56, 15)"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Battle Button",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0.5450980392156862,
+                                "g": 0.6745098039215687,
+                                "b": 0.058823529411764705
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "effects": [
+                            {
+                              "type": "INNER_SHADOW",
+                              "color": {
+                                "r": 0.608,
+                                "g": 0.737,
+                                "b": 0.059,
+                                "a": 1
+                              },
+                              "offset": {
+                                "x": 2,
+                                "y": 2
+                              },
+                              "radius": 0
+                            }
+                          ],
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0.059,
+                                "g": 0.22,
+                                "b": 0.059,
+                                "a": 1
+                              },
+                              "strokeWeight": 4,
+                              "strokeAlign": "CENTER"
+                            }
+                          ],
+                          "type": "FRAME",
+                          "size": {
+                            "w": 176,
+                            "h": 24
+                          },
+                          "cornerRadius": 4,
+                          "children": [
+                            {
+                              "name": "BATTLE",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0.059,
+                                    "g": 0.22,
+                                    "b": 0.059,
+                                    "a": 1
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "type": "TEXT",
+                              "text": "BATTLE",
+                              "font": {
+                                "fontName": {
+                                  "family": "VT323",
+                                  "style": "Regular"
+                                },
+                                "size": 20,
+                                "case": "UPPER"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "color": "rgb(15, 56, 15)"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Settings Button",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0.5450980392156862,
+                                "g": 0.6745098039215687,
+                                "b": 0.058823529411764705
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "effects": [
+                            {
+                              "type": "INNER_SHADOW",
+                              "color": {
+                                "r": 0.608,
+                                "g": 0.737,
+                                "b": 0.059,
+                                "a": 1
+                              },
+                              "offset": {
+                                "x": 2,
+                                "y": 2
+                              },
+                              "radius": 0
+                            }
+                          ],
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0.059,
+                                "g": 0.22,
+                                "b": 0.059,
+                                "a": 1
+                              },
+                              "strokeWeight": 4,
+                              "strokeAlign": "CENTER"
+                            }
+                          ],
+                          "type": "FRAME",
+                          "size": {
+                            "w": 176,
+                            "h": 24
+                          },
+                          "cornerRadius": 4,
+                          "children": [
+                            {
+                              "name": "SETTINGS",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0.059,
+                                    "g": 0.22,
+                                    "b": 0.059,
+                                    "a": 1
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "type": "TEXT",
+                              "text": "SETTINGS",
+                              "font": {
+                                "fontName": {
+                                  "family": "VT323",
+                                  "style": "Regular"
+                                },
+                                "size": 20,
+                                "case": "UPPER"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "color": "rgb(15, 56, 15)"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Stats Section",
+          "type": "FRAME",
+          "size": {
+            "w": 352,
+            "h": 64
+          },
+          "layout": {
+            "mode": "HORIZONTAL",
+            "spacing": 4
+          },
+          "children": [
+            {
+              "name": "Steps Widget",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.5450980392156862,
+                    "g": 0.6745098039215687,
+                    "b": 0.058823529411764705
+                  },
+                  "opacity": 1
+                }
+              ],
+              "effects": [
+                {
+                  "type": "INNER_SHADOW",
+                  "color": {
+                    "r": 0.608,
+                    "g": 0.737,
+                    "b": 0.059,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 2,
+                    "y": 2
+                  },
+                  "radius": 0
+                }
+              ],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.059,
+                    "g": 0.22,
+                    "b": 0.059,
+                    "a": 1
+                  },
+                  "strokeWeight": 4,
+                  "strokeAlign": "CENTER"
+                }
+              ],
+              "type": "FRAME",
+              "size": {
+                "w": 108,
+                "h": 48
+              },
+              "layout": {
+                "mode": "VERTICAL",
+                "mainAlign": "CENTER",
+                "crossAlign": "CENTER"
+              },
+              "cornerRadius": 4,
+              "children": [
+                {
+                  "name": "STEPS",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.059,
+                        "g": 0.22,
+                        "b": 0.059,
+                        "a": 1
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "type": "TEXT",
+                  "text": "STEPS",
+                  "font": {
+                    "fontName": {
+                      "family": "VT323",
+                      "style": "Regular"
+                    },
+                    "size": 16,
+                    "case": "UPPER"
+                  },
+                  "color": "rgb(15, 56, 15)"
+                },
+                {
+                  "name": "7,560",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.059,
+                        "g": 0.22,
+                        "b": 0.059,
+                        "a": 1
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "type": "TEXT",
+                  "text": "7,560",
+                  "font": {
+                    "fontName": {
+                      "family": "VT323",
+                      "style": "Regular"
+                    },
+                    "size": 24
+                  },
+                  "color": "rgb(15, 56, 15)"
+                }
+              ]
+            },
+            {
+              "name": "Calories Widget",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.5450980392156862,
+                    "g": 0.6745098039215687,
+                    "b": 0.058823529411764705
+                  },
+                  "opacity": 1
+                }
+              ],
+              "effects": [
+                {
+                  "type": "INNER_SHADOW",
+                  "color": {
+                    "r": 0.608,
+                    "g": 0.737,
+                    "b": 0.059,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 2,
+                    "y": 2
+                  },
+                  "radius": 0
+                }
+              ],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.059,
+                    "g": 0.22,
+                    "b": 0.059,
+                    "a": 1
+                  },
+                  "strokeWeight": 4,
+                  "strokeAlign": "CENTER"
+                }
+              ],
+              "type": "FRAME",
+              "size": {
+                "w": 108,
+                "h": 48
+              },
+              "layout": {
+                "mode": "VERTICAL",
+                "mainAlign": "CENTER",
+                "crossAlign": "CENTER"
+              },
+              "cornerRadius": 4,
+              "children": [
+                {
+                  "name": "CALORIES",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.059,
+                        "g": 0.22,
+                        "b": 0.059,
+                        "a": 1
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "type": "TEXT",
+                  "text": "CALORIES",
+                  "font": {
+                    "fontName": {
+                      "family": "VT323",
+                      "style": "Regular"
+                    },
+                    "size": 16,
+                    "case": "UPPER"
+                  },
+                  "color": "rgb(15, 56, 15)"
+                },
+                {
+                  "name": "356",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.059,
+                        "g": 0.22,
+                        "b": 0.059,
+                        "a": 1
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "type": "TEXT",
+                  "text": "356",
+                  "font": {
+                    "fontName": {
+                      "family": "VT323",
+                      "style": "Regular"
+                    },
+                    "size": 24
+                  },
+                  "color": "rgb(15, 56, 15)"
+                }
+              ]
+            },
+            {
+              "name": "Workout Widget",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.5450980392156862,
+                    "g": 0.6745098039215687,
+                    "b": 0.058823529411764705
+                  },
+                  "opacity": 1
+                }
+              ],
+              "effects": [
+                {
+                  "type": "INNER_SHADOW",
+                  "color": {
+                    "r": 0.608,
+                    "g": 0.737,
+                    "b": 0.059,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 2,
+                    "y": 2
+                  },
+                  "radius": 0
+                }
+              ],
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.059,
+                    "g": 0.22,
+                    "b": 0.059,
+                    "a": 1
+                  },
+                  "strokeWeight": 4,
+                  "strokeAlign": "CENTER"
+                }
+              ],
+              "type": "FRAME",
+              "size": {
+                "w": 108,
+                "h": 48
+              },
+              "layout": {
+                "mode": "VERTICAL",
+                "mainAlign": "CENTER",
+                "crossAlign": "CENTER"
+              },
+              "cornerRadius": 4,
+              "children": [
+                {
+                  "name": "WORKOUT",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.059,
+                        "g": 0.22,
+                        "b": 0.059,
+                        "a": 1
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "type": "TEXT",
+                  "text": "WORKOUT",
+                  "font": {
+                    "fontName": {
+                      "family": "VT323",
+                      "style": "Regular"
+                    },
+                    "size": 16,
+                    "case": "UPPER"
+                  },
+                  "color": "rgb(15, 56, 15)"
+                },
+                {
+                  "name": "32min",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.059,
+                        "g": 0.22,
+                        "b": 0.059,
+                        "a": 1
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "type": "TEXT",
+                  "text": "32min",
+                  "font": {
+                    "fontName": {
+                      "family": "VT323",
+                      "style": "Regular"
+                    },
+                    "size": 24
+                  },
+                  "color": "rgb(15, 56, 15)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Controls Section",
+      "type": "FRAME",
+      "size": {
+        "w": 390,
+        "h": 180
+      },
+      "layout": {
+        "mode": "HORIZONTAL",
+        "mainAlign": "SPACE_BETWEEN",
+        "crossAlign": "MAX"
+      },
+      "children": [
+        {
+          "name": "D-Pad",
+          "fills": [
+            {
+              "type": "SOLID",
+              "color": {
+                "r": 0.21568627450980393,
+                "g": 0.2549019607843137,
+                "b": 0.3176470588235294
+              },
+              "opacity": 1
+            }
+          ],
+          "type": "FRAME",
+          "size": {
+            "w": 80,
+            "h": 80
+          },
+          "cornerRadius": 5,
+          "children": [
+            {
+              "name": "Horizontal Bar",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.21568627450980393,
+                    "g": 0.2549019607843137,
+                    "b": 0.3176470588235294
+                  },
+                  "opacity": 1
+                }
+              ],
+              "type": "RECTANGLE",
+              "size": {
+                "w": 80,
+                "h": 26.67
+              },
+              "cornerRadius": 5
+            },
+            {
+              "name": "Vertical Bar",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0.21568627450980393,
+                    "g": 0.2549019607843137,
+                    "b": 0.3176470588235294
+                  },
+                  "opacity": 1
+                }
+              ],
+              "type": "RECTANGLE",
+              "size": {
+                "w": 26.67,
+                "h": 80
+              },
+              "cornerRadius": 5
+            }
+          ]
+        },
+        {
+          "name": "Button Group",
+          "type": "FRAME",
+          "size": {
+            "w": 200,
+            "h": 80
+          },
+          "layout": {
+            "mode": "HORIZONTAL",
+            "spacing": 48,
+            "crossAlign": "CENTER"
+          },
+          "children": [
+            {
+              "name": "Start Select Container",
+              "rotation": -20,
+              "type": "FRAME",
+              "size": {
+                "w": 40,
+                "h": 60
+              },
+              "layout": {
+                "mode": "VERTICAL",
+                "spacing": 16,
+                "mainAlign": "CENTER"
+              },
+              "children": [
+                {
+                  "name": "Start Button",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.21568627450980393,
+                        "g": 0.2549019607843137,
+                        "b": 0.3176470588235294
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.122,
+                        "g": 0.161,
+                        "b": 0.216,
+                        "a": 1
+                      },
+                      "strokeWeight": 1,
+                      "strokeAlign": "CENTER"
+                    }
+                  ],
+                  "type": "RECTANGLE",
+                  "size": {
+                    "w": 40,
+                    "h": 10
+                  },
+                  "cornerRadius": 5
+                },
+                {
+                  "name": "Select Button",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.21568627450980393,
+                        "g": 0.2549019607843137,
+                        "b": 0.3176470588235294
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.122,
+                        "g": 0.161,
+                        "b": 0.216,
+                        "a": 1
+                      },
+                      "strokeWeight": 1,
+                      "strokeAlign": "CENTER"
+                    }
+                  ],
+                  "type": "RECTANGLE",
+                  "size": {
+                    "w": 40,
+                    "h": 10
+                  },
+                  "cornerRadius": 5
+                }
+              ]
+            },
+            {
+              "name": "AB Buttons",
+              "type": "FRAME",
+              "size": {
+                "w": 112,
+                "h": 50
+              },
+              "layout": {
+                "mode": "HORIZONTAL",
+                "spacing": 16
+              },
+              "children": [
+                {
+                  "name": "B Button",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.6392156862745098,
+                        "g": 0.16470588235294117,
+                        "b": 0.3843137254901961
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "effects": [
+                    {
+                      "type": "DROP_SHADOW",
+                      "color": {
+                        "r": 0.471,
+                        "g": 0.094,
+                        "b": 0.29,
+                        "a": 1
+                      },
+                      "offset": {
+                        "x": 0,
+                        "y": 4
+                      },
+                      "radius": 0
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.271,
+                        "g": 0.039,
+                        "b": 0.039,
+                        "a": 1
+                      },
+                      "strokeWeight": 2,
+                      "strokeAlign": "CENTER"
+                    }
+                  ],
+                  "type": "ELLIPSE",
+                  "size": {
+                    "w": 50,
+                    "h": 50
+                  }
+                },
+                {
+                  "name": "A Button",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.6392156862745098,
+                        "g": 0.16470588235294117,
+                        "b": 0.3843137254901961
+                      },
+                      "opacity": 1
+                    }
+                  ],
+                  "effects": [
+                    {
+                      "type": "DROP_SHADOW",
+                      "color": {
+                        "r": 0.471,
+                        "g": 0.094,
+                        "b": 0.29,
+                        "a": 1
+                      },
+                      "offset": {
+                        "x": 0,
+                        "y": 4
+                      },
+                      "radius": 0
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 0.271,
+                        "g": 0.039,
+                        "b": 0.039,
+                        "a": 1
+                      },
+                      "strokeWeight": 2,
+                      "strokeAlign": "CENTER"
+                    }
+                  ],
+                  "type": "ELLIPSE",
+                  "size": {
+                    "w": 50,
+                    "h": 50
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Speaker Section",
+      "type": "FRAME",
+      "size": {
+        "w": 390,
+        "h": 20
+      },
+      "layout": {
+        "mode": "HORIZONTAL",
+        "mainAlign": "MAX"
+      },
+      "children": [
+        {
+          "name": "Speaker Grill",
+          "rotation": -20,
+          "type": "FRAME",
+          "size": {
+            "w": 50,
+            "h": 10
+          },
+          "layout": {
+            "mode": "HORIZONTAL",
+            "mainAlign": "SPACE_BETWEEN"
+          },
+          "children": [
+            {
+              "name": "Slit 1",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0,
+                    "g": 0,
+                    "b": 0
+                  },
+                  "opacity": 1
+                }
+              ],
+              "type": "RECTANGLE",
+              "size": {
+                "w": 4,
+                "h": 10
+              }
+            },
+            {
+              "name": "Slit 2",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0,
+                    "g": 0,
+                    "b": 0
+                  },
+                  "opacity": 1
+                }
+              ],
+              "type": "RECTANGLE",
+              "size": {
+                "w": 4,
+                "h": 10
+              }
+            },
+            {
+              "name": "Slit 3",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0,
+                    "g": 0,
+                    "b": 0
+                  },
+                  "opacity": 1
+                }
+              ],
+              "type": "RECTANGLE",
+              "size": {
+                "w": 4,
+                "h": 10
+              }
+            },
+            {
+              "name": "Slit 4",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0,
+                    "g": 0,
+                    "b": 0
+                  },
+                  "opacity": 1
+                }
+              ],
+              "type": "RECTANGLE",
+              "size": {
+                "w": 4,
+                "h": 10
+              }
+            },
+            {
+              "name": "Slit 5",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0,
+                    "g": 0,
+                    "b": 0
+                  },
+                  "opacity": 1
+                }
+              ],
+              "type": "RECTANGLE",
+              "size": {
+                "w": 4,
+                "h": 10
+              }
+            },
+            {
+              "name": "Slit 6",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 0,
+                    "g": 0,
+                    "b": 0
+                  },
+                  "opacity": 1
+                }
+              ],
+              "type": "RECTANGLE",
+              "size": {
+                "w": 4,
+                "h": 10
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "designSystem": {
+      "colors": {
+        "gameBoyDarkest": "#0F380F",
+        "gameBoyDark": "#306230",
+        "gameBoyLight": "#8BAC0F",
+        "gameBoyLightest": "#9BBC0F",
+        "shellGray": "#E5E7EB",
+        "bezelGray": "#4B5563",
+        "buttonRed": "#A32A62"
+      },
+      "fonts": {
+        "pixel": "VT323",
+        "system": "Inter"
+      },
+      "effects": {
+        "pixelBorder": {
+          "type": "INNER_SHADOW",
+          "lightShadow": {
+            "color": "#9BBC0F",
+            "offset": {
+              "x": 2,
+              "y": 2
+            }
+          },
+          "darkShadow": {
+            "color": "#306230",
+            "offset": {
+              "x": -2,
+              "y": -2
+            }
+          }
+        }
+      }
+    },
+    "components": {
+      "pixelButton": {
+        "backgroundColor": "#8BAC0F",
+        "borderColor": "#0F380F",
+        "borderWidth": 4,
+        "textColor": "#0F380F",
+        "font": "VT323"
+      },
+      "statWidget": {
+        "backgroundColor": "#8BAC0F",
+        "borderColor": "#0F380F",
+        "borderWidth": 4,
+        "textColor": "#0F380F",
+        "font": "VT323"
+      }
+    },
+    "notes": [
+      "This is a Game Boy-styled fitness tracker interface",
+      "Uses authentic Game Boy green LCD color palette",
+      "Includes interactive controls (D-pad, A/B buttons, Start/Select)",
+      "Features fitness tracking stats (Steps, Calories, Workout time)",
+      "Character image should be pixelated/8-bit style",
+      "VT323 font gives authentic retro gaming feel"
+    ]
+  }
 }

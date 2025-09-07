@@ -1,0 +1,67 @@
+{
+  "name": "Sample (Make)",
+  "blocks": [
+    {
+      "type": "text",
+      "name": "Title",
+      "text": "Hello 16BitFit \ud83d\udc4b",
+      "size": 28,
+      "color": "#0F380F"
+    },
+    {
+      "type": "container",
+      "name": "Card",
+      "w": 342,
+      "h": 120,
+      "fill": "#F3F4F6",
+      "cornerRadius": 16,
+      "layout": {
+        "mode": "HORIZONTAL",
+        "padding": 12,
+        "spacing": 8,
+        "mainAlign": "MIN",
+        "crossAlign": "MIN"
+      },
+      "children": [
+        {
+          "type": "box",
+          "name": "Thumb",
+          "w": 120,
+          "h": 80,
+          "fill": "#E5E7EB",
+          "cornerRadius": 8
+        },
+        {
+          "type": "container",
+          "name": "Right",
+          "w": 200,
+          "h": 80,
+          "fill": "#FFFFFF",
+          "layout": {
+            "mode": "VERTICAL",
+            "padding": 8,
+            "spacing": 6,
+            "mainAlign": "MIN",
+            "crossAlign": "MIN"
+          },
+          "children": [
+            {
+              "type": "text",
+              "name": "Card Title",
+              "text": "Card Title",
+              "size": 16,
+              "color": "#111111"
+            },
+            {
+              "type": "text",
+              "name": "Meta",
+              "text": "3 sets \u2022 12 reps",
+              "size": 14,
+              "color": "#306230"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

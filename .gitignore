@@ -1,0 +1,6 @@
+node_modules/
+converter/my-inputs/
+.DS_Store
+*.log
+.env
+figma-plugin/.env

@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <style>
+      body { font: 12px/1.4 -apple-system, Inter, Roboto, sans-serif; margin: 16px; }
+      textarea { width: 100%; height: 180px; }
+      .row { display: flex; gap: 8px; margin-top: 8px; }
+      input[type=file] { flex: 1; }
+      button { padding: 8px 12px; border: 1px solid #ccc; background: #fff; border-radius: 6px; cursor: pointer; }
+      .small { font-size: 11px; color: #666; }
+    </style>
+  </head>
+  <body>
+    <h3>Import Design Tree JSON</h3>
+    <textarea id="json" placeholder="Paste JSON..."></textarea>
+    <div class="row">
+      <input id="file" type="file" accept=".json,application/json"/>
+      <button id="loadSample">Load Sample</button>
+      <button id="import">Import</button>
+    </div>
+    <p class="small">Nodes supported: FRAME (Auto Layout), RECTANGLE, TEXT.</p>
+    <script>
+      const ta = document.getElementById('json');
+      document.getElementById('file').addEventListener('change', async (e) => {
+        const f = e.target.files[0]; if (!f) return;
+        ta.value = await f.text();
+      });
+      document.getElementById('loadSample').addEventListener('click', async () => {
+        const res = await fetch('sample_design.json');
+        ta.value = await res.text();
+      });
+      document.getElementById('import').addEventListener('click', () => {
+        parent.postMessage({ pluginMessage: { type: 'import-json', text: ta.value } }, '*');
+      });
+    </script>
+  </body>
+</html>

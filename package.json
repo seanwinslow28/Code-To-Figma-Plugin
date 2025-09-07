@@ -9,8 +9,9 @@
     "install:all": "npm -w converter i",
     "convert:stitch": "node converter/src/index.js --source stitch --input converter/fixtures/stitch-sample.html --out build/figma-design-tree.json",
     "convert:make": "node converter/src/index.js --source make --input converter/fixtures/make-sample.json --out build/figma-design-tree.json",
-    "convert:stitch:mine": "node converter/src/index.js --source stitch --input converter/my-inputs/my-stitch.html --out build/figma-design-tree.json",
-    "convert:make:mine": "node converter/src/index.js --source make --input converter/my-inputs/my-make.json --out build/figma-design-tree.json",
+    "convert:stitch:mine": "node converter/src/indexV2.js --source stitch --input converter/my-inputs/stitch.html --out build/figma-design-tree.json",
+    "convert:make:mine": "node converter/src/indexV2.js --source make --input converter/my-inputs/make.json --out build/figma-design-tree.json",
+    "test:convert": "node converter/src/indexV2.js --source make --input converter/my-inputs/make.json --out build/figma-design-tree.json && node converter/src/validate.js build/figma-design-tree.json",
     "package": "node tools/package.js"
   },
   "devDependencies": {

@@ -1,0 +1,115 @@
+{
+  "type": "FRAME",
+  "name": "Sample (Make)",
+  "size": {
+    "w": 390,
+    "h": 844
+  },
+  "fills": [
+    {
+      "hex": "#FFFFFF"
+    }
+  ],
+  "layout": {
+    "mode": "VERTICAL",
+    "padding": 24,
+    "spacing": 16,
+    "mainAlign": "MIN",
+    "crossAlign": "MIN"
+  },
+  "children": [
+    {
+      "type": "TEXT",
+      "name": "Title",
+      "text": "Hello 16BitFit 👋",
+      "font": {
+        "family": "Roboto",
+        "style": "Regular",
+        "size": 28
+      },
+      "color": "#0F380F"
+    },
+    {
+      "type": "FRAME",
+      "name": "Card",
+      "size": {
+        "w": 342,
+        "h": 120
+      },
+      "fills": [
+        {
+          "hex": "#F3F4F6"
+        }
+      ],
+      "layout": {
+        "mode": "HORIZONTAL",
+        "padding": 12,
+        "spacing": 8,
+        "mainAlign": "MIN",
+        "crossAlign": "MIN"
+      },
+      "cornerRadius": 16,
+      "children": [
+        {
+          "type": "RECTANGLE",
+          "name": "Thumb",
+          "size": {
+            "w": 120,
+            "h": 80
+          },
+          "fills": [
+            {
+              "hex": "#E5E7EB"
+            }
+          ],
+          "cornerRadius": 8
+        },
+        {
+          "type": "FRAME",
+          "name": "Right",
+          "size": {
+            "w": 200,
+            "h": 80
+          },
+          "fills": [
+            {
+              "hex": "#FFFFFF"
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "padding": 8,
+            "spacing": 6,
+            "mainAlign": "MIN",
+            "crossAlign": "MIN"
+          },
+          "cornerRadius": 0,
+          "children": [
+            {
+              "type": "TEXT",
+              "name": "Card Title",
+              "text": "Card Title",
+              "font": {
+                "family": "Roboto",
+                "style": "Regular",
+                "size": 16
+              },
+              "color": "#111111"
+            },
+            {
+              "type": "TEXT",
+              "name": "Meta",
+              "text": "3 sets • 12 reps",
+              "font": {
+                "family": "Roboto",
+                "style": "Regular",
+                "size": 14
+              },
+              "color": "#306230"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

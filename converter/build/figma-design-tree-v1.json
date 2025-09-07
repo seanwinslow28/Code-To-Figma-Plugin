@@ -1,0 +1,78 @@
+{
+  "type": "FRAME",
+  "name": "Game Boy Fitness Tracker Prototype",
+  "size": {
+    "w": 390,
+    "h": 844
+  },
+  "fills": [
+    {
+      "hex": "#FFFFFF"
+    }
+  ],
+  "layout": {
+    "mode": "VERTICAL",
+    "padding": 24,
+    "spacing": 16,
+    "mainAlign": "MIN",
+    "crossAlign": "MIN"
+  },
+  "children": [
+    {
+      "type": "RECTANGLE",
+      "name": "Power LED Section",
+      "size": {
+        "w": 320,
+        "h": 120
+      },
+      "fills": [
+        {
+          "hex": "#F3F4F6"
+        }
+      ],
+      "cornerRadius": 12
+    },
+    {
+      "type": "RECTANGLE",
+      "name": "Screen Section",
+      "size": {
+        "w": 320,
+        "h": 120
+      },
+      "fills": [
+        {
+          "hex": "#F3F4F6"
+        }
+      ],
+      "cornerRadius": 12
+    },
+    {
+      "type": "RECTANGLE",
+      "name": "Controls Section",
+      "size": {
+        "w": 320,
+        "h": 120
+      },
+      "fills": [
+        {
+          "hex": "#F3F4F6"
+        }
+      ],
+      "cornerRadius": 12
+    },
+    {
+      "type": "RECTANGLE",
+      "name": "Speaker Section",
+      "size": {
+        "w": 320,
+        "h": 120
+      },
+      "fills": [
+        {
+          "hex": "#F3F4F6"
+        }
+      ],
+      "cornerRadius": 12
+    }
+  ]
+}

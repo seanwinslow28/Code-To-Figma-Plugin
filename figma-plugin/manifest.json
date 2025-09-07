@@ -5,6 +5,6 @@
   "editorType": [
     "figma"
   ],
-  "main": "code.js",
+  "main": "codeV2.js",
   "ui": "ui.html"
 }

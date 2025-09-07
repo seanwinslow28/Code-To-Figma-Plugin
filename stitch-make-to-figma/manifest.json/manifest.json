@@ -1,0 +1,10 @@
+{
+  "name": "Stitch/Make \u2192 Figma Layers",
+  "id": "com.yourname.stitch-make-to-figma",
+  "api": "1.0.0",
+  "editorType": [
+    "figma"
+  ],
+  "main": "code.js",
+  "ui": "ui.html"
+}
