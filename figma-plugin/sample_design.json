@@ -1,0 +1,47 @@
+{
+  "type": "FRAME",
+  "name": "Screen",
+  "size": {
+    "w": 390,
+    "h": 844
+  },
+  "fills": [
+    {
+      "hex": "#FFFFFF"
+    }
+  ],
+  "layout": {
+    "mode": "VERTICAL",
+    "padding": 24,
+    "spacing": 16,
+    "mainAlign": "MIN",
+    "crossAlign": "MIN"
+  },
+  "children": [
+    {
+      "type": "TEXT",
+      "name": "Title",
+      "text": "Hello",
+      "font": {
+        "family": "Roboto",
+        "style": "Regular",
+        "size": 28
+      },
+      "color": "#111111"
+    },
+    {
+      "type": "RECTANGLE",
+      "name": "Card",
+      "size": {
+        "w": 342,
+        "h": 120
+      },
+      "fills": [
+        {
+          "hex": "#F3F4F6"
+        }
+      ],
+      "cornerRadius": 16
+    }
+  ]
+}

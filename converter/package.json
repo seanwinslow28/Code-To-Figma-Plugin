@@ -1,0 +1,12 @@
+{
+  "name": "stitch-make-to-figma-converter",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "code2design": "./src/index.js"
+  },
+  "dependencies": {
+    "node-html-parser": "^6.1.13",
+    "yargs": "^17.7.2"
+  }
+}
